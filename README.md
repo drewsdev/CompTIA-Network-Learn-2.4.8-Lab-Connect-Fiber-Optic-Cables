@@ -22,10 +22,10 @@ To determine which network components to use, examine the ports on the switch an
 ![Server Back](/fb_sttxjk.jpg)
 The ST to LC fiber cable is the only cable that can be used to connect the switch and the server.
 
-* LC connectors have two connectors linked together. LC connectors can only be inserted one way.
+* LC connectors have two connectors linked together. LC connectors can only be inserted one way.  
 ![LC Top](fiber-lc-top.jpg)
 
-* ST connectors twist on using a BNC connector. An ST cable has two color-coded ST connectors. They have one for transmit (Tx) and one for receive (Rx).
+* ST connectors twist on using a BNC connector. An ST cable has two color-coded ST connectors. They have one for transmit (Tx) and one for receive (Rx).  
 ![ST Red](/fiber-st-red.jpg)
 ![ST Black](/fiber-st-black.jpg)
 
